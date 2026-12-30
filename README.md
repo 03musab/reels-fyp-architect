@@ -1,4 +1,4 @@
-# Reels FYP Architect — Portable AI Agent Skill
+# Reels FYP Architect - Portable AI Agent Skill
 
 Turn any AI coding agent (Google Antigravity, Claude Code, Codex, Cursor, etc.) into an end-to-end **Instagram Reels researcher, visual auditor, and code-based Reel studio**.
 
