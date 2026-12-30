@@ -1,0 +1,55 @@
+{
+  "output_filename": "Day01_ReadLoop_Checklist.mp4",
+  "duration": 8.8,
+  "theme": "obsidian",
+  "brand": {
+    "handle": "@yourbrand",
+    "url": "yourbrand.com",
+    "accent_dark": "#19D889",
+    "accent_light": "#10b981",
+    "accent_deep": "#065f46",
+    "accent_tint": "#ecfdf5"
+  },
+  "series_tag": "DAY 01 · LAUNCH CHECKLIST",
+  "headline_html": "Don't ship your landing page until you fix these <span class=\"hl\">8 conversion killers</span>",
+  "subhead": "Most visitors bounce in 4 seconds before reading your features.",
+  "cover_stat": "8 FIXES",
+  "cover_headline_html": "Check these <span class=\"hl\">8 page traps</span> before launch.",
+  "cover_sub": "Save this 8 second checklist before your next product launch.",
+  "footer_prefix": "FREE AUDIT",
+  "keyword": "CHECKLIST",
+  "items": [
+    {
+      "title": "Vague hero headline",
+      "detail": "State who it is for and the concrete outcome in under 10 words."
+    },
+    {
+      "title": "Buried primary CTA",
+      "detail": "One high-contrast button must sit cleanly above the fold."
+    },
+    {
+      "title": "No real product visual",
+      "detail": "Show actual UI or workflow proof, not abstract 3D blobs."
+    },
+    {
+      "title": "Missing social proof near CTA",
+      "detail": "Place real user numbers or quotes right under the hero button."
+    },
+    {
+      "title": "Forced signup before value",
+      "detail": "Let visitors try a free zero-login micro-tool first."
+    },
+    {
+      "title": "Feature list without outcomes",
+      "detail": "Rewrite every spec into time saved, money made, or risk cut."
+    },
+    {
+      "title": "Slow mobile hero load",
+      "detail": "Compress hero media so first paint lands under 1.5 seconds."
+    },
+    {
+      "title": "No clear pricing anchor",
+      "detail": "Eliminate mystery pricing so qualified buyers self-select fast."
+    }
+  ]
+}

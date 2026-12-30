@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.chrome_profile/
+reels_study/
+*.mp4
+renders/
+qa_frames/
+node_modules/

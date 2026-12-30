@@ -1,0 +1,73 @@
+{
+  "output_filename": "Day02_Editorial_UI_Teardown.mp4",
+  "series_tag": "DAY 02 · CONVERSION TEARDOWN",
+  "voice_name": "Fenrir",
+  "atempo": 1.12,
+  "brand": {
+    "handle": "@yourbrand",
+    "url": "yourbrand.com",
+    "accent_dark": "#19D889",
+    "accent_light": "#10b981",
+    "accent_deep": "#065f46",
+    "accent_tint": "#ecfdf5",
+    "alert_hex": "#be123c",
+    "alert_tint": "#fff1f2"
+  },
+  "cover_headline_html": "If your signups look like <em>this</em>.",
+  "cover_sub": "Why visitors drop off in 4 seconds and the 10 second fix.",
+  "scene1": {
+    "spoken": "Most visitors leave your landing page in four seconds before they ever scroll to your features.",
+    "headline_html": "If your signups look like <em>this</em>",
+    "big_stat": "34%",
+    "stat_kicker": "HERO RETENTION",
+    "stat_badge": "DROP OFF AT 4s",
+    "axis_y_label": "100% VISITORS",
+    "axis_x1_label": "4 SEC HERO SCAN",
+    "axis_x2_label": "SIGNED UP",
+    "bottom_callout_html": "Your <span class=\"mark\">first screen</span> is the problem.",
+    "caption_html": "Visitors bounce in <span class=\"cap-rose\">4 seconds</span> before seeing your features."
+  },
+  "scene2": {
+    "spoken": "It is rarely your product. Three silent friction traps kill conversions: vague hero headlines, forced login walls, and missing visual proof.",
+    "headline_html": "3 silent traps <em>killing</em> signups",
+    "points": [
+      {
+        "title": "Vague hero headlines",
+        "detail": "Clever slogans hide what your product actually does."
+      },
+      {
+        "title": "Forced login walls",
+        "detail": "Asking for an account before showing value kills trust."
+      },
+      {
+        "title": "Missing live UI proof",
+        "detail": "Visitors want to see the real outcome in under 5 seconds."
+      }
+    ],
+    "caption_html": "Not your product. <span class=\"cap-em\">3 silent friction traps</span> kill signups."
+  },
+  "scene3": {
+    "spoken": "Watch what happens when you sharpen the headline, show real UI proof, and unlock a free zero login demo. Your conversion score jumps from thirty four percent straight to eighty eight.",
+    "headline_html": "Fix 3 gaps, watch the <em>jump</em>",
+    "window_title": "yourbrand.com · Live Audit",
+    "before_value": 34,
+    "after_value": 88,
+    "unit": "%",
+    "before_status": "HIGH BOUNCE",
+    "after_status": "CONVERTING ✓",
+    "button_label": "Fix 3 Gaps Free →",
+    "fixed_chips": [
+      "Clear Hero",
+      "Zero-Login Demo",
+      "Live UI Proof"
+    ],
+    "caption_html": "Fix 3 gaps and watch conversions jump <span class=\"cap-em\">34% → 88%</span>."
+  },
+  "scene4": {
+    "spoken": "Run your page free with zero login at yourbrand dot com, or comment AUDIT for the link.",
+    "badge": "FREE · ZERO LOGIN · 10 SECONDS",
+    "headline_html": "Stop losing visitors at <em>4 seconds</em>.",
+    "keyword": "AUDIT",
+    "caption_html": "Test free at <span class=\"cap-em\">yourbrand.com</span> · Comment <span class=\"cap-em\">AUDIT</span>"
+  }
+}
